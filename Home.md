@@ -1,37 +1,17 @@
-目前关于apikey申请和修改，请在“账户 - API管理”页面进行相关操作。
+# WebSocket Market API
+* [WebSocket API소개](https://github.com/huanghui9101/API_BITEX_COIN/wiki/WebSocket-API%EC%86%8C%EA%B0%9C)
+* [요청 및 구독 설명](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EC%9A%94%EC%B2%AD-%EB%B0%8F-%EA%B5%AC%EB%8F%85-%EC%84%A4%EB%AA%85)
+* [WebSocket API Reference](https://github.com/huanghui9101/API_BITEX_COIN/wiki/API-Reference)
+* [오류 코드](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EC%98%A4%EB%A5%98-%EC%BD%94%EB%93%9C)
+* Code Samples
 
-支持**所有火币Pro站和HADAX站交易中**的交易对
-
-域名建议：
-
-Pro站：境内服务器建议使用 api.huobipro.com
-
-HADAX站：api.hadax.com
-
-常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
-
-欢迎有优秀 maker 策略交易量大的用户参与长期做市商项目。如果资产中有大于30BTC资产，请提供以下信息到api_service@huobi.com:
-
-> 1. 提供uid
-> 2. 提供其他交易平台证明交易量截图（比如30天内成交量，或者VIP等级等）
+# REST Market&Trade API
+* [REST API 소개](https://github.com/huanghui9101/API_BITEX_COIN/wiki/REST-API-%EC%86%8C%EA%B0%9C)
+* [보안 인증](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EB%B3%B4%EC%95%88-%EC%9D%B8%EC%A6%9D)
+* [요청 설명](https://github.com/huanghui9101/API_BITEX_COIN/wiki/%EC%9A%94%EC%B2%AD-%EC%84%A4%EB%AA%85)
+* [API Reference](https://github.com/huanghui9101/API_BITEX_COIN/wiki/REST-API-Reference)
+* [오류 코드](https://github.com/huanghui9101/API_BITEX_COIN/wiki/REST_error_code)
+* Code Samples
 
 
-# WebSocket行情API<br>
- >  **适用于 火币Pro站和HADAX站**<br>
-
-* [WebSocket API简介](WS_introduction)<br>
-* [请求与订阅说明](WS_request)<br>
-* [API Reference](WS_api_reference)<br>
-* [错误代码](WS_error_code)<br>
-* [代码示例](https://github.com/huobiapi/WebSocket-API-demos)<br>
-
-# REST行情、交易API<br>
- >  **适用于 火币Pro站和HADAX站**<br>
-
-* [REST API简介](REST_introduction)<br>
-* [签名认证(重要，请仔细阅读)](REST_authentication)<br>
-* [请求说明(一定要看)](REST_request)<br>
-* [API Reference](REST_api_reference)<br>
-* [错误代码](REST_error_code)<br>
-* [代码示例](https://github.com/huobiapi/REST-API-demos)<br>
 

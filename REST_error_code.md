@@ -1,35 +1,35 @@
-## 错误码
+# 오류코드
 
-### 行情 API 错误码
+### 시세 API 오류코드
 
-| 错误码  |  描述 |
+| 오류 코드  |  설명 |
 |-----|-----|
-| bad-request | 错误请求 |
-| invalid-parameter | 参数错 |
-| invalid-command | 指令错 |
-code 的具体解释, 参考对应的 `err-msg`.
+| bad-request | 요청 오류 |
+| invalid-parameter | Parameter 오류 |
+| invalid-command | 명령 오류 |
+code 의 구체적인 설명은 해당 err-msg. 참고
 
-### 交易 API 错误码
+### 거래 API 오류 코드
 
-| 错误码  |  描述 |
+| 오류 코드  |  설명 |
 |-----|-----|
-| base-symbol-error |  交易对不存在 |
-| base-currency-error |  币种不存在 |
-| base-date-error | 错误的日期格式 |
-| account-transfer-balance-insufficient-error | 余额不足无法冻结 |
-| bad-argument | 无效参数 |
-| api-signature-not-valid | API签名错误 |
-| gateway-internal-error | 系统繁忙，请稍后再试|
-|security-require-assets-password|需要输入资金密码|
-|audit-failed| 下单失败|
-|ad-ethereum-addresss| 请输入有效的以太坊地址|
-|order-accountbalance-error| 账户余额不足|
-| order-limitorder-price-error|限价单下单价格超出限制 |
-|order-limitorder-amount-error|限价单下单数量超出限制 |
-|order-orderprice-precision-error|下单价格超出精度限制 |
-|order-orderamount-precision-error|下单数量超过精度限制|
-|order-marketorder-amount-error|下单数量超出限制|
-|order-queryorder-invalid|查询不到此条订单|
-|order-orderstate-error|订单状态错误|
-|order-datelimit-error|查询超出时间限制|
-|order-update-error|订单更新出错|
+| base-symbol-error |  거래쌍 없음 |
+| base-currency-error |  코인 없음 |
+| base-date-error | 날짜 형식 오류 |
+| account-transfer-balance-insufficient-error | 잔액 부족으로 동결 불가 |
+| bad-argument | 무효한Parameter |
+| api-signature-not-valid | API 서명 오류 |
+| gateway-internal-error | 시스템이 폭주하고 있으므로 잠시 후 다시 시도해 주세요|
+|security-require-assets-password|자금 비밀번호를 입력해야 합니다|
+|audit-failed| 주문 실패|
+|ad-ethereum-addresss| 유효한 ETH주소를 입력해 주세요|
+|order-accountbalance-error| 계정 잔액 부족|
+| order-limitorder-price-error|지정가 주문 가격 한도 초과 |
+|order-limitorder-amount-error|지정가 주문 수량 한도 초과 |
+|order-orderprice-precision-error|주문 가격 최소 단위 한도 초과 |
+|order-orderamount-precision-error|주문 수량 최소 단위 한도 초과과|
+|order-marketorder-amount-error|주문 수량 한도 초과|
+|order-queryorder-invalid|해당 주문서를 조회할 수 없음|
+|order-orderstate-error|주문서 상태 오류|
+|order-datelimit-error|시간 제한 초과 조회|
+|order-update-error|주문서 업데이트 오류|
